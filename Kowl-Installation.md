@@ -1,0 +1,37 @@
+This page describes how to install Kowl on your platform. If you would like to install Kowl Business instead, there's a separate page providing all details.
+
+## Docker images
+
+Docker images are available on [Quay.io](https://quay.io/repository/cloudhut/kowl?tab=tags). We comply with semantic versioning and every new release is pushed to Quay. Additionally we publish a new docker image after each push to master.
+
+## Binaries
+
+We do not provide any precompiled binaries as of now, but you can obviously build them on your own by mimicing the steps in the [Dockerfile](https://github.com/cloudhut/kowl/blob/master/Dockerfile). If you want us to provide binaries please let us know in the issues. If there's enough interest we'll provide them in the future.
+
+## Deployment
+
+While Kowl was written to be deployed in Kubernetes it does not have any specific dependencies. You can run it with any other container orchestrator or on bare metal.
+
+### Kubernetes
+
+We maintain a [Helm chart](https://github.com/cloudhut/charts) as well as a [Terraform module](https://github.com/cloudhut/terraform-modules) which makes it easy to deploy Kowl or it's business version on Kubernetes. Please refer to these repos for further documentation and/or help.
+
+If you want to create your own manifest you can either browse through the Helm chart or Terraform module linked above or refer to the [below section](#other).
+
+### Other
+
+Kowl must be configured using flags and a YAML config file. You must pass the path to your yaml config via flags and they should be used for all sensitive input (such as Kafka passwords). All available flags along with a reference YAML config are described below.
+
+#### Flags
+
+| Argument | Description | Default |
+| --- | --- | --- |
+| --config.filepath | Path to the config file | (No default) |
+| --kafka.sasl.password | SASL Password | (No default) |
+| --kafka.sasl.gssapi.password | Kerberos password if auth type user auth is used | (No default) |
+| --kafka.tls.passphrase | Passphrase to decrypt the TLS key (leave empty for unencrypted key files) | (No default) |
+
+
+#### Config File
+
+All available settings which can be configured in your YAML config can be found here and should document themselves: [/docs/config/kowl.yaml](https://github.com/cloudhut/kowl/blob/master/docs/config/kowl.yaml)
