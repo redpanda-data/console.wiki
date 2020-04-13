@@ -1,1 +1,0 @@
-In this wiki you'll find documentation about how to configure Kowl and Kowl Business. If there are still open questions after reading this documentation please don't hesitate to submit an issue.
