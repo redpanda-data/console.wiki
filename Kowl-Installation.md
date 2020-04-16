@@ -20,7 +20,7 @@ If you want to create your own manifest you can either browse through the Helm c
 
 ### Other
 
-Kowl must be configured using flags and a YAML config file. You must pass the path to your yaml config via flags and they should be used for all sensitive input (such as Kafka passwords). All available flags along with a reference YAML config are described below.
+Kowl must be configured using flags and a YAML config file. Flags must be used to set the path to your YAML config file. Additionally you can use flags for all sensitive input (such as Kafka passwords). All available flags along with a reference YAML config are described below.
 
 #### Flags
 
