@@ -10,9 +10,26 @@ This section guides you through the required steps to setup an OAuth application
 
 #### 1. Create a Google Cloud project
 
+If you do not already have a Google Cloud project you must create one first. Open Google Cloud's [Resource Manager](https://console.developers.google.com/cloud-resource-manager) and log into your account. Click "Create Project" and fill in the requested details.
+
 ![Create Google Cloud Project](https://github.com/cloudhut/kowl/blob/master/docs/assets/create-google-project.png)
 
+You'll have a notification in the top right bar once your project has successfully been setup. This process may take a short while.
+
 #### 2. Setup OAuth consent screen
+
+When your Google Project is ready to be used go ahead and [setup an OAuth consent screen](https://console.cloud.google.com/apis/credentials/consent). Before proceeding with the setup make sure your desired project is chosen in the toolbar at the top. When it asks you for the User Type choose `External` unless you know Kowl will only be used by users within your organization.
+
+![Create OAuth Consent Screen Google Cloud](https://github.com/cloudhut/kowl/blob/master/docs/assets/google-oauth-consent-setup.png)
+
+Fill in the required fields. Below fields may give you an idea what to fill in:
+
+- **Application Name:** Kowl Business
+- **Application Logo:** Your company's or Kowl's logo
+- **Scopes:** No additional scope is required
+- **Authorized domains:** Add all top level domains under which Kowl will be accessible (e.g. `mycompany.com`)
+- **Application Homepage link:** Link to Kowl Domain (e.g. `https://kowl.prod.mycompany.com`)
+- **Application Privacy Policy link:** URL to your privacy policy
 
 #### 3. Generate OAuth credentials
 
