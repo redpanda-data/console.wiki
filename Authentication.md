@@ -10,6 +10,8 @@ This section guides you through the required steps to setup an OAuth application
 
 #### 1. Create a Google Cloud project
 
+![Create Google Cloud Project](https://github.com/cloudhut/kowl/blob/master/docs/assets/create-google-project.png)
+
 #### 2. Setup OAuth consent screen
 
 #### 3. Generate OAuth credentials
