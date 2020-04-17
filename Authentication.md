@@ -31,7 +31,17 @@ Fill in the required fields. Below fields may give you an idea what to fill in:
 - **Application Homepage link:** Link to Kowl Domain (e.g. `https://kowl.prod.mycompany.com`)
 - **Application Privacy Policy link:** URL to your privacy policy
 
+Save the consent screen afterwards.
+
 #### 3. Generate OAuth credentials
+
+Click [here](https://console.cloud.google.com/apis/credentials/consent) to create OAuth credentials. Choose application type `Web application`.
+
+![Google OAuth Credentials setup](https://github.com/cloudhut/kowl/blob/master/docs/assets/google-oauth-credentials-setup.png)
+
+You could use `Kowl Business` as Name for your OAuth client and you need to add a valid redirect URI. The realtive path to the callback handler for Google is `/login/callbacks/google`. If you host Kowl under `https://kowl.prod.mycompany.com` you need to authorize `https://kowl.prod.mycompany.com/login/callbacks/google` as redirect URI.
+
+Once you've entered all details, proceed by clicking "Create". A dialog box will open which shows you the **Client ID** along with it's **Client Secret**. Copy both values to a safe and secure location before clicking the "OK" button to proceed. We'll need these credentials in the Kowl config.
 
 #### 4. Google Groups Sync
 
