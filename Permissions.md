@@ -57,7 +57,7 @@ Excludes work exactly like includes. They can be used to revert / exclude select
 
 #### Allowed Actions
 
-The array `allowedActions` defines all actions which shall be granted for your permissions block. You can use granular actions such as `seeTopic` or primitive roles like `viewer`. Depending on the resource you can apply different actions. 
+The array `allowedActions` defines all actions which shall be granted for your permissions block. You can use granular actions such as `seeTopic` or [primitive actions](#primitive-actions) like `viewer`. Depending on the resource you can apply different actions. 
 This is an overview of all actions by resource:
 
 ##### Resource: Application
@@ -82,6 +82,18 @@ This is an overview of all actions by resource:
 `seeConsumerGroup` : See a consumer group in the group overview list along with it's lag information
 
 ##### Primitive Actions
+
+We regularly add new features and therefore we also add new actions. Every time we add a new action you must allow that action in your role definitions explicitly so that users can use it. This may be annoying if you don't need granular permissions. For this purpose we provide primitive actions for each resource which basically represent a set of actions as follows:
+
+| Primitive Action | Resource Name | Actions |
+|---|---|---|
+| `viewer` | `application` | [`viewConfig`]
+| `viewer` | `topics` | [`seeTopic`, `viewPartitions`, `viewConfig`, `viewMessages`, `viewConsumers`]
+| `viewer` | `consumerGroups` | `seeConsumerGroup`
+| `editor` | `*` | [`viewer`]
+| `admin` | `*` | [`editor`]
+
+> :triangular_flag_on_post: As of now there are no editing (e.g. edit consumer group offsets) or administrating features (e.g. delete a Kafka topic). These primitive permissions do already exist for each resource though.
 
 ## Role Bindings
 
