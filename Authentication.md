@@ -25,6 +25,10 @@ login:
 
 Before configuring Kowl you must create an OAuth application at GitHub. If you intend to use GitHub Teams in Role Bindings you need to create a GitHub app in your organization instead of an OAuth application.
 
+### Configure GitHub OAuth
+
+In your YAML config you can configure the OAuth access like this. Only users who have at least one permission (defined in RoleBindings) will be able to login.
+
 ```yaml
 login:
   # jwtSecret can be any random password, but it must be the same across all replicas you run. It is used to sign JWTs
