@@ -45,8 +45,35 @@ Once you've entered all details, proceed by clicking "Create". A dialog box will
 
 #### 4. Google Groups Sync
 
-Refer to permissions page?
+If desired you can bind permissions (Roles) to Google Groups defined in your organization (see [Permissions](https://github.com/cloudhut/kowl/wiki/Permissions)). Therefore you must grant Kowl permissions to resolve the memberships of all bound Google Groups.
 
+> :triangular_flag_on_post: Private Google Groups which are managed by different organizations can not be resolved.
+
+###### Create a service account
+
+At first we need to create a new Google Service account by either browsing to IAM & Admin -> Service Accounts or by directly clicking [here](https://console.cloud.google.com/iam-admin/serviceaccounts). Again, make sure you are working in the right Google Project by verifying the selected project name in the top bar. Click `Create Service Account` to proceed and fill in the fields like this:
+
+![Create Service Account Google Cloud](https://github.com/cloudhut/kowl/blob/master/docs/assets/google-sa-google-groups.png)
+
+After clicking `Create` you can add service account permissions. This service account does not need any further project roles, hence just click the `Continue` button. At the 3rd step we want to furnish a new Key for this service account. Do so by clicking the `Create Key` button and choose JSON afterwards. This will download a JSON file to your computer, we'll need it when deploying Kowl.
+
+![Create Service Account Google Cloud](https://github.com/cloudhut/kowl/blob/master/docs/assets/google-sa-google-groups2.png)
+
+###### Grant domain wide delegation to service account
+
+Now we need to grant the domain-wide delegation permission. You can do that by finding the created service account in the IAM & Admin -> Service accounts overview and editing it as illustrated here:
+
+![Create Service Account Google Cloud](https://github.com/cloudhut/kowl/blob/master/docs/assets/google-sa-google-groups3.png)
+
+On the new page expand the `Show domain-wide delegation` option and tick the checkbox.
+
+![Create Service Account Google Cloud](https://github.com/cloudhut/kowl/blob/master/docs/assets/google-sa-google-groups4.png)
+
+Afterwards save the key. In the [Credentials](https://console.cloud.google.com/apis/credentials) page, you should now see the new service account listed under "OAuth 2.0 client IDs". Copy the "Client ID", as it will be used in the next step.
+
+###### Authorizing use of the Admin SDK API
+
+Click here to go to Google's page for the "Admin SDK" API. Click "Enable" to enable the API for your project. Note that if the API has already been enabled on your project, then you will see the word "API enabled" along with a green checkmark.
 ### Configure Google OAuth
 - Groups Setup
 - Config
