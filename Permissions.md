@@ -44,6 +44,17 @@ Includes is an array of strings where each string represents a "selector" on whi
 
 #### Excludes
 
+Excludes work exactly like includes. They can be used to revert / exclude selectors which had been included. Example:
+
+```yaml
+- resource: topics
+  includes: 
+    - "/finance-.*/" # Regex, matches all topic names which begin with "finance-"
+  excludes:
+    - "finance-sensitive" # Exclude the topic "finance-sensitive", so that no permissions are applied on this topic
+  allowedActions: ["seeTopic"]
+```
+
 #### Allowed Actions
 
 
