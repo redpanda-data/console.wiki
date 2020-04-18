@@ -15,16 +15,36 @@ roles:
         excludes: []
         allowedActions: ["admin"]
 ```
+### Permissions
 
-The permissions has 4 properties (`resource`, `includes`, `excludes` and `allowedActions`) which we'll explain now:
+The `permissions` property is an array of permissions where each item consists 4 subproperties (`resource`, `includes`, `excludes` and `allowedActions`) which we'll explain now:
 
-##### Resource
+#### Resource
 
-##### Includes
+Specifies the resource kind on which the permissions shall be applied. To date the following resources exist:
 
-##### Excludes
+| Resource Name | Description |
+|---|---|
+| application | Kowl specific permissions |
+| topics | Kafka topics |
+| consumerGroups | Kafka consumer groups |
+| cluster | Kafka cluster wide actions |
 
-##### Allowed Actions
+#### Includes
+
+Includes is an array of strings where each string represents a "selector" on which the allowed actions shall be applied. The selector usually refers to the name of the given resource (e. g. Topic Name, Consumer Group ID, ...). If the string is escaped with `/` the string is interpreted as regex. Example:
+
+```yaml
+- resource: topics
+  includes: 
+    - "/finance-.*/" # Regex, matches all topic names which begin with "finance-"
+    - "fin-agg" # Matches topic with the exact name "fin-agg"
+  allowedActions: ["seeTopic"]
+```
+
+#### Excludes
+
+#### Allowed Actions
 
 
 - Optional regex for includes and excludes
