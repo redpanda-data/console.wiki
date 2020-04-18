@@ -76,12 +76,10 @@ This is an overview of all actions by resource:
 
 `viewConsumers` : View all consumers which consume that topic
 
-| Resource | Allowed Actions |
-|---|---|
-| application | `viewConfig` |
-| topics |  |
-| consumerGroups | Kafka consumer groups |
-| cluster | Kafka cluster wide actions |
+
+##### Resource: Consumer Groups
+
+`seeConsumerGroup` : See a consumer group in the group overview list along with it's lag information
 
 ##### Primitive Actions
 
