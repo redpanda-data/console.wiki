@@ -57,10 +57,33 @@ Excludes work exactly like includes. They can be used to revert / exclude select
 
 #### Allowed Actions
 
+The array `allowedActions` defines all actions which shall be granted for your permissions block. You can use granular actions such as `seeTopic` or primitive roles like `viewer`. Depending on the resource you can apply different actions. 
+This is an overview of all actions by resource:
 
-- Optional regex for includes and excludes
-- Examples
-- Reference config
+##### Resource: Application
+
+`viewConfig` : Allows you to show Roles and resolved role bindings in an admin panel
+
+##### Resource: Topics
+
+`seeTopic` : See a topic in the topic overview list
+
+`viewPartitions` : View partition details (watermarks, message count, partition IDs, ...)
+
+`viewConfig` :  View Kafka topic configuration
+
+`viewMessages` : View messages in a topic
+
+`viewConsumers` : View all consumers which consume that topic
+
+| Resource | Allowed Actions |
+|---|---|
+| application | `viewConfig` |
+| topics |  |
+| consumerGroups | Kafka consumer groups |
+| cluster | Kafka cluster wide actions |
+
+##### Primitive Actions
 
 ## Role Bindings
 
