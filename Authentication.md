@@ -73,7 +73,25 @@ Afterwards save the key. In the [Credentials](https://console.cloud.google.com/a
 
 ###### Authorizing use of the Admin SDK API
 
-Click here to go to Google's page for the "Admin SDK" API. Click "Enable" to enable the API for your project. Note that if the API has already been enabled on your project, then you will see the word "API enabled" along with a green checkmark.
+Open Google's [Admin SDK API](https://console.cloud.google.com/apis/library/admin.googleapis.com) and click "Enable" to enable the API for your project. Note that if the API has already been enabled on your project, then you will see "API enabled" along with a green checkmark.
+
+![Authorize Admin SDK API](https://github.com/cloudhut/kowl/blob/master/docs/assets/google-sa-google-groups5.png)
+
+Now go to the Google Admin console (you may be prompted to log in again). Select "Security" from the available controls (click "More Controls" if it is not visible when the page first loads).
+
+![Admin Console Overview](https://github.com/cloudhut/kowl/blob/master/docs/assets/google-sa-google-groups6.jpg)
+
+Click the "Advanced settings" option, and select "Manage API client access" from the resulting panel.
+
+![API client access in Google Admin Console](https://github.com/cloudhut/kowl/blob/master/docs/assets/google-sa-google-groups7.jpg)
+
+In the "Client Name" field, enter the Client ID of the service account that you have created. You will need to provide the following "API Scopes" for the service account that we have created:
+
+- `https://www.googleapis.com/auth/admin.directory.group.readonly`
+- `https://www.googleapis.com/auth/admin.directory.user.readonly`
+
+Type these into the field titled "One or More API Scopes", as a comma-separated list. After these have been filled in, click the "Authorize" button.
+
 ### Configure Google OAuth
 - Groups Setup
 - Config
