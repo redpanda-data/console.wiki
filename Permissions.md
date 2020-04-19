@@ -1,3 +1,7 @@
+<p align="center">
+<b>:loudspeaker: This page documents Kowl Business exclusive features.</b>
+</p>
+
 In Kowl Business we use Role-based access control (RBAC) to regulate what a user is allowed to do. This section describes the RBAC concepts, how you can create Roles and RoleBindings and how you can debug someone elses permissions.
 
 ## Roles
