@@ -2,11 +2,11 @@ This page describes how to install Kowl on your platform. If you would like to i
 
 ## Docker images
 
-Docker images are available on [Quay.io](https://quay.io/repository/cloudhut/kowl?tab=tags). We comply with semantic versioning and every new release is pushed to Quay. Additionally we publish a new docker image after each push to master.
+Docker images are available on Quay.io for [Kowl](https://quay.io/repository/cloudhut/kowl?tab=tags) and [Kowl Business](https://quay.io/repository/cloudhut/kowl-business?tab=tags). We comply with semantic versioning and every new release is pushed to Quay. Additionally we publish a new docker image after each push to master.
 
 ## Binaries
 
-We do not provide any precompiled binaries as of now, but you can obviously build them on your own by mimicing the steps in the [Dockerfile](https://github.com/cloudhut/kowl/blob/master/Dockerfile). If you want us to provide binaries please let us know in the issues. If there's enough interest we'll provide them in the future.
+We do not provide any precompiled binaries as of now. For Kowl you can obviously build them on your own by mimicing the steps in the [Dockerfile](https://github.com/cloudhut/kowl/blob/master/Dockerfile). If you want us to provide binaries please let us know in the issues. If there's enough interest we'll provide them in the future as part of our release process.
 
 ## Deployment
 
@@ -26,6 +26,10 @@ If your Kafka cluster requires TLS authentication you can make certificates avai
 
 #### Flags
 
+##### Kowl
+
+These flags apply to Kowl and Kowl Business.
+
 | Argument | Description | Default |
 | --- | --- | --- |
 | --config.filepath | Path to the config file | (No default) |
@@ -33,6 +37,15 @@ If your Kafka cluster requires TLS authentication you can make certificates avai
 | --kafka.sasl.gssapi.password | Kerberos password if auth type user auth is used | (No default) |
 | --kafka.tls.passphrase | Passphrase to decrypt the TLS key (leave empty for unencrypted key files) | (No default) |
 
+##### Kowl Business
+
+As the Business version is an extension of the normal Kowl version you'll have above described flags plus these flags available:
+
+| Argument | Description | Default |
+| --- | --- | --- |
+| --cloudhut.license-token | CloudHut license token which is issued after registration at cloudhut.dev | (No default)
+| --login.google.client-secret | OAuth Client Secret for Google | (No default, optional)
+| --login.github.client-secret | OAuth Client Secret for GitHub | (No default, optional)
 
 #### Config File
 
