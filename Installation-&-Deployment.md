@@ -1,5 +1,4 @@
-This page describes how to install Kowl on your platform. If you would like to install Kowl Business instead, there's a separate page providing all details.
-
+This page describes how to install Kowl (Business) on your platform.
 ## Docker images
 
 Docker images are available on Quay.io for [Kowl](https://quay.io/repository/cloudhut/kowl?tab=tags) and [Kowl Business](https://quay.io/repository/cloudhut/kowl-business?tab=tags). We comply with semantic versioning and every new release is pushed to Quay. Additionally we publish a new docker image after each push to master.
