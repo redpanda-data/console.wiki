@@ -48,4 +48,8 @@ As the Business version is an extension of the normal Kowl version you'll have a
 
 #### Config File
 
-All available settings which can be configured in your YAML config can be found here and should document themselves: [/docs/config/kowl.yaml](https://github.com/cloudhut/kowl/blob/master/docs/config/kowl.yaml)
+All available settings which can be configured in your YAML config can be found here and should document themselves:
+
+[/docs/config/kowl.yaml](https://github.com/cloudhut/kowl/blob/master/docs/config/kowl.yaml)
+
+[/docs/config/kowl-business.yaml](https://github.com/cloudhut/kowl/blob/master/docs/config/kowl-business.yaml)
