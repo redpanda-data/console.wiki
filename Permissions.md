@@ -95,11 +95,11 @@ We regularly add new features and therefore we also add new actions. Every time 
 
 | Primitive Action | Resource Name | Actions |
 |---|---|---|
-| `viewer` | `application` | [`viewConfig`]
-| `viewer` | `topics` | [`seeTopic`, `viewPartitions`, `viewConfig`, `viewMessages`, `viewConsumers`]
-| `viewer` | `consumerGroups` | `seeConsumerGroup`
-| `editor` | `*` | [`viewer`]
-| `admin` | `*` | [`editor`]
+| `view` | `application` | [`viewConfig`]
+| `view` | `topics` | [`seeTopic`, `viewPartitions`, `viewConfig`, `viewMessages`, `viewConsumers`]
+| `view` | `consumerGroups` | [`seeConsumerGroup`]
+| `edit` | `application`, `topics`, `consumerGroups` | [`view`]
+| `admin` | `application`, `topics`, `consumerGroups` | [`edit`]
 
 > :triangular_flag_on_post: As of now there are no editing (e.g. edit consumer group offsets) or administrating features (e.g. delete a Kafka topic). The respective primitive actions (editor, admin) do already exist for each resource though.
 
