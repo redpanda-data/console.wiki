@@ -40,7 +40,7 @@ Specifies the resource kind on which the permissions shall be applied. To date t
 
 #### Includes
 
-Includes is an array of strings where each string represents a "selector" on which the allowed actions shall be applied. The selector usually refers to the name of the given resource (e. g. Topic Name, Consumer Group ID, ...). If the string is escaped with `/` the string is interpreted as regex. Example:
+Includes is an array of strings where each string represents a "selector" on which the allowed actions shall be applied. The selector usually refers to the name of the given resource (e. g. Topic Name, Consumer Group ID, ...). If the string is surrounded with `/` the string is interpreted as regex. Example:
 
 ```yaml
 - resource: topics
@@ -93,13 +93,13 @@ This is an overview of all actions by resource:
 
 We regularly add new features and therefore we also add new actions. Every time we add a new action you must allow that action in your role definitions explicitly so that users can use it. This may be annoying if you don't need granular permissions. For this purpose we provide primitive actions for each resource which basically represent a set of actions as follows:
 
-| Primitive Action | Resource Name | Actions |
+| Resource Name | Primitive Action | Actions |
 |---|---|---|
-| `view` | `application` | [`viewConfig`]
-| `view` | `topics` | [`seeTopic`, `viewPartitions`, `viewConfig`, `viewMessages`, `viewConsumers`]
-| `view` | `consumerGroups` | [`seeConsumerGroup`]
-| `edit` | `application`, `topics`, `consumerGroups` | [`view`]
-| `admin` | `application`, `topics`, `consumerGroups` | [`edit`]
+| `application` | `view` | [`viewConfig`]
+| `topics` | `view` | [`seeTopic`, `viewPartitions`, `viewConfig`, `viewMessages`, `viewConsumers`]
+| `consumerGroups` | `view` | [`seeConsumerGroup`]
+| `application`, `topics`, `consumerGroups` | `edit` | [`view`]
+| `application`, `topics`, `consumerGroups` | `admin` | [`edit`]
 
 > :triangular_flag_on_post: As of now there are no editing (e.g. edit consumer group offsets) or administrating features (e.g. delete a Kafka topic). The respective primitive actions (editor, admin) do already exist for each resource though.
 
@@ -134,11 +134,11 @@ This role binding binds all Google accounts which are a member of `dev-team-clou
 
 #### Kinds
 
-All supported kinds are `group` and `user`. In the future there might be a third kind `serviceAccount`.
+Supported kinds are: `group` and `user`. In the future there might be a third kind `serviceAccount`.
 
 #### Providers
 
-All supported providers are `Google` and `GitHub`.
+Supported providers are: `Google` and `GitHub`.
 
 #### Name
 
