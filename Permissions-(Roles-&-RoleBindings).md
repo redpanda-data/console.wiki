@@ -22,6 +22,9 @@ roles:
 
 A full example can be found [here](https://github.com/cloudhut/kowl/blob/master/docs/config/kowl-business-roles.yaml).
 
+### Primitive Roles
+
+Kowl Business provides predefined primitive roles such as `viewer`, `editor` and `admin`. Users who do not need granular permissions can use these roles. As the names suggest these roles can contain either all viewing permissions (e.g. viewing topics...), all editing permissions (e.g. edit consumer group offsets) or administrative permissions (e.g. delete topics).
 
 ### Permissions
 
