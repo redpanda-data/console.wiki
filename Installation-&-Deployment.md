@@ -29,7 +29,7 @@ In general we only use flags to specify the path to your config file which conta
 
 ##### Kowl
 
-These flags apply to Kowl and Kowl Business.
+As the Business version is an extension of the normal Kowl version these flags apply to Kowl **and** Kowl Business.
 
 | Argument | Description | Default |
 | --- | --- | --- |
@@ -39,8 +39,6 @@ These flags apply to Kowl and Kowl Business.
 | --kafka.tls.passphrase | Passphrase to decrypt the TLS key (leave empty for unencrypted key files) | (No default) |
 
 ##### Kowl Business
-
-As the Business version is an extension of the normal Kowl version you'll have above described flags plus these flags available:
 
 | Argument | Description | Default |
 | --- | --- | --- |
