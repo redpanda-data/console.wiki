@@ -22,10 +22,6 @@ roles:
 
 A full example can be found [here](https://github.com/cloudhut/kowl/blob/master/docs/config/kowl-business-roles.yaml).
 
-### Primitive Roles
-
-Kowl Business provides predefined primitive roles such as `viewer`, `editor` and `admin`. Users who do not need granular permissions can use these roles. As the names suggest these roles can contain either all viewing permissions (e.g. viewing topics...), all editing permissions (e.g. edit consumer group offsets) or administrative permissions (e.g. delete topics).
-
 ### Permissions
 
 The `permissions` property is an array of permissions where each item consists 4 subproperties (`resource`, `includes`, `excludes` and `allowedActions`) which we'll explain now:
@@ -105,6 +101,10 @@ We regularly add new features and therefore we also add new actions. Every time 
 | `application`, `topics`, `consumerGroups` | `admin` | [`edit`]
 
 > :triangular_flag_on_post: As of now there are no editing (e.g. edit consumer group offsets) or administrating features (e.g. delete a Kafka topic). The respective primitive actions (editor, admin) do already exist for each resource though.
+
+### Primitive Roles
+
+Kowl Business provides predefined primitive roles such as `viewer`, `editor` and `admin`. Users who do not need granular permissions can use these roles. As the names suggest these roles can contain either all viewing permissions (e.g. viewing topics...), all editing permissions (e.g. edit consumer group offsets) or administrative permissions (e.g. delete topics).
 
 ## Role Bindings
 
