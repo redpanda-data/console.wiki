@@ -25,6 +25,8 @@ If your Kafka cluster requires TLS authentication you can make certificates avai
 
 #### Flags
 
+In general we only use flags to specify the path to your config file which contains all the actual configuration. Because Kowl requires sensitive information such as credentials, we offer further flags so that you don't need to put them into your YAML configuration. This way the YAML config can be pushed into your repository while sensitive information can be mounted during the deployment process.
+
 ##### Kowl
 
 These flags apply to Kowl and Kowl Business.
@@ -46,10 +48,14 @@ As the Business version is an extension of the normal Kowl version you'll have a
 | --login.google.client-secret | OAuth Client Secret for Google | (No default, optional)
 | --login.github.client-secret | OAuth Client Secret for GitHub | (No default, optional)
 
-#### Config File
+#### Config Files
 
-All available settings which can be configured in your YAML config can be found here and should document themselves:
+All available settings which can be configured in your YAML configs can be found here and should document themselves:
 
 [/docs/config/kowl.yaml](https://github.com/cloudhut/kowl/blob/master/docs/config/kowl.yaml)
 
 [/docs/config/kowl-business.yaml](https://github.com/cloudhut/kowl/blob/master/docs/config/kowl-business.yaml)
+
+[/docs/config/kowl-business-roles.yaml](https://github.com/cloudhut/kowl/blob/master/docs/config/kowl-business-roles.yaml)
+
+[/docs/config/kowl-business-role-bindings.yaml](https://github.com/cloudhut/kowl/blob/master/docs/config/kowl-business-role-bindings.yaml)
