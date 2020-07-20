@@ -7,6 +7,13 @@ Docker images are available on Quay.io for [Kowl](https://quay.io/repository/clo
 
 We do not provide any precompiled binaries as of now. For Kowl you can obviously build them on your own by mimicing the steps in the [Dockerfile](https://github.com/cloudhut/kowl/blob/master/Dockerfile). If you want us to provide binaries please let us know in the issues. If there's enough interest we'll provide them in the future as part of our release process.
 
+## OAuth Setup
+
+Kowl Business supports Authentication and Authorization. In order to configure OAuth you first must setup the OAuth application in your desired identity provider:
+
+- [Google OAuth setup](https://github.com/cloudhut/kowl/blob/master/docs/provider-setup/google.md#google-oauth-provider-setup)
+- GitHub OAuth setup (TODO)
+
 ## Deployment
 
 While Kowl was written to be deployed in Kubernetes it does not have any specific dependencies. You can run it with any other container orchestrator or on bare metal.
