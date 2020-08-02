@@ -81,6 +81,8 @@ This is an overview of all actions by resource:
 
 `viewMessages` : View messages in a topic
 
+`useSearchFilter` : Allows the user to use the JavaScript interpreter to filter messages with JavaScript code
+
 `viewConsumers` : View all consumers which consume that topic
 
 
@@ -95,7 +97,7 @@ We regularly add new features and therefore we also add new actions. Every time 
 | Resource Name | Primitive Action | Actions |
 |---|---|---|
 | `application` | `view` | [`viewConfig`]
-| `topics` | `view` | [`seeTopic`, `viewPartitions`, `viewConfig`, `viewMessages`, `viewConsumers`]
+| `topics` | `view` | [`seeTopic`, `viewPartitions`, `viewConfig`, `viewMessages`, `useSearchFilter`, `viewConsumers`]
 | `consumerGroups` | `view` | [`seeConsumerGroup`]
 | `application`, `topics`, `consumerGroups` | `edit` | [`view`]
 | `application`, `topics`, `consumerGroups` | `admin` | [`edit`]
